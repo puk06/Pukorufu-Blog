@@ -116,7 +116,6 @@ lang: 'ja'
 - ヘアアクセサリー(HP): [動く！ PixelBoot ヘアアクセサリー (+なで警告ギミック) - ARCA-WORKS](https://arca-works.booth.pm/items/7081568)
 - ヘアアクセサリー（さめ）: [ゆるっとシャーク🦈ヘアクリップ - かこい亭](https://kakoi-s.booth.pm/items/6026483)
 - ヘアアクセサリー(雲): [雲ヘアピン Cloud Hair Accessory - ham.am / はむあむ](https://ham-am.booth.pm/items/5410436)
-- 表情: デフォルトベース + [シフォンChiffon100Type❥FaceAnimation表情パッケージ.𖥔⌖݁˚ - ShapeshifterClinic](https://shapeshiftercl.booth.pm/items/5594654)
 - アイテクスチャ: [Ciel アイテクスチャ - meiのshop❣ (仮)](https://mei18.booth.pm/items/6123293)
 
 ---
