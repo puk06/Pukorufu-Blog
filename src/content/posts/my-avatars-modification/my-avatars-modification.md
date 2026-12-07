@@ -94,9 +94,10 @@ lang: 'ja'
 
 - ヘイロー: [フォロワー2000人記念　エクリプスヘイロー - ぽた屋](https://pokotaaa.booth.pm/items/5854580)
 - 顔の絆創膏: [にゃんこ ばんそうこう（Cat Bandage） - こけっこぴよぴよ](https://tosakahiyoshi.booth.pm/items/4137208)
-- ヘアアクセサリー: [☁Fefe's Hair Accessories☁ - felicitafelice](https://felicitafelice.booth.pm/items/4666852)
-- パンダアクセ（ねこてんシフォン）: [🐼Panda Accessories🐼【MA対応】#arupaka_VRC - arupaka](https://arupaka001.booth.pm/items/6680176)
-- 雲ヘアピン: [雲ヘアピン Cloud Hair Accessory - ham.am / はむあむ](https://ham-am.booth.pm/items/5410436)
+- ヘアアクセサリー（Error404）: [【VRC想定･MA対応】デジタルヘアアクセ Digital Hair Accessories【アクセサリー】 - ham.am / はむあむ](https://ham-am.booth.pm/items/5659402)
+- ヘアアクセサリー(HP): [動く！ PixelBoot ヘアアクセサリー (+なで警告ギミック) - ARCA-WORKS](https://arca-works.booth.pm/items/7081568)
+- ヘアアクセサリー（さめ）: [ゆるっとシャーク🦈ヘアクリップ - かこい亭](https://kakoi-s.booth.pm/items/6026483)
+- ヘアアクセサリー(雲): [雲ヘアピン Cloud Hair Accessory - ham.am / はむあむ](https://ham-am.booth.pm/items/5410436)
 - 表情: デフォルトベース + [シフォンChiffon100Type❥FaceAnimation表情パッケージ.𖥔⌖݁˚ - ShapeshifterClinic](https://shapeshiftercl.booth.pm/items/5594654)
 - アイテクスチャ: [Ciel アイテクスチャ - meiのshop❣ (仮)](https://mei18.booth.pm/items/6123293)
 
@@ -112,7 +113,7 @@ lang: 'ja'
 **アクセサリー**
 
 - 眼鏡: [Metal Frame Glasses - ranchino](https://ranchino.booth.pm/items/3750938)
-- 雲ヘアピン: [雲ヘアピン Cloud Hair Accessory - ham.am / はむあむ](https://ham-am.booth.pm/items/5410436)
+- ヘアアクセサリー(雲): [雲ヘアピン Cloud Hair Accessory - ham.am / はむあむ](https://ham-am.booth.pm/items/5410436)
 - 耳: [ショコラ -Chocolat- - あまとうさぎ](https://komado.booth.pm/items/6405390)
 - しっぽ: [シフォン -Chiffon- - あまとうさぎ](https://komado.booth.pm/items/5354471)
 
@@ -132,7 +133,7 @@ lang: 'ja'
 
 **アクセサリー**
 
-- 雲ヘアピン: [雲ヘアピン Cloud Hair Accessory - ham.am / はむあむ](https://ham-am.booth.pm/items/5410436)
+- ヘアアクセサリー(雲): [雲ヘアピン Cloud Hair Accessory - ham.am / はむあむ](https://ham-am.booth.pm/items/5410436)
 - ヘアアクセサリー(写真 | HPがMAX): [☁Fefe's Hair Accessories☁ - felicitafelice](https://felicitafelice.booth.pm/items/4666852)
 - ヘアアクセサリー(HPが1減ってる): [動く！ PixelBoot ヘアアクセサリー (+なで警告ギミック) - ARCA-WORKS](https://arca-works.booth.pm/items/7081568)
 - 耳ヘイロー: [キロ Kyro Neko Hoodie🐈︎ - くろねこ](https://shop-kuroneko.booth.pm/items/8243183)
